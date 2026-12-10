@@ -60,9 +60,15 @@ def add_measure(games, scale_to_box=True, baseline_rows=None):
     # (robustness.py uses it for road games only).
     #
     # _above = _game - _own
+    #
+    # A game with 0 penalties in the box score is a measured zero, not missing
+    # play-by-play, so it counts (as 0 of every type). A game with box penalties
+    # but no flags in the text is missing play-by-play and stays out.
     g = games.copy()
     has_text = g["text_flags"] > 0
-    in_base = has_text if baseline_rows is None else has_text & baseline_rows
+    zero_box = g["penalties"] == 0
+    usable = has_text | zero_box
+    in_base = usable if baseline_rows is None else usable & baseline_rows
     key = [g["season"], g["team"]]
 
     for c in FOUR:
@@ -70,7 +76,7 @@ def add_measure(games, scale_to_box=True, baseline_rows=None):
             est = g[c] / g["text_flags"].where(has_text) * g["penalties"]
         else:
             est = g[c].astype(float)
-        est = est.where(has_text)
+        est = est.mask(zero_box & ~has_text, 0.0).where(usable)
         base = est.where(in_base)
         total = base.groupby(key).transform("sum")
         count = base.groupby(key).transform("count")

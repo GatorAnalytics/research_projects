@@ -125,6 +125,16 @@ def main():
     cover = v.groupby("stadium")["gap"].apply(lambda s: (s <= 1).mean())
     say(f"   text within one penalty of the box: Florida {cover['Florida']:.0%}, range over the 16 stadiums {cover.min():.0%} to {cover.max():.0%}")
 
+    # are visitors at Florida flagged more in total, or is it the mix? Box score
+    # penalties of every kind, above the visitor's own average, same games as item 1
+    say("\n9. All penalties (box score total), above the visitor's own average")
+    box = games["penalties"].astype(float).where(add_measure(games)["four_game"].notna())
+    key = [games["season"], games["team"]]
+    total, count = box.groupby(key).transform("sum"), box.groupby(key).transform("count")
+    games_box = games.assign(all_above=box - (total - box) / (count - 1).replace(0, np.nan))
+    v_box = v.join(games_box["all_above"])
+    say(f"   all penalties: {florida_vs_rest(v_box, 'all_above')}")
+
     (RESULTS / "robustness.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 

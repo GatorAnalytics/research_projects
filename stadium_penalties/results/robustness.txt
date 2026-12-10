@@ -1,33 +1,36 @@
 1. Main measure (box penalties x play-by-play type share)
-   four types: Florida +0.81 (rank 1 of 16, 117 games), other 15 +0.35, p vs own average <0.0001, p vs other 15 0.0057
-   delay of game: Florida +0.40 (rank 1 of 16, 117 games), other 15 +0.13, p vs own average <0.0001, p vs other 15 0.0023
+   four types: Florida +0.82 (rank 1 of 16, 117 games), other 15 +0.35, p vs own average <0.0001, p vs other 15 0.0048
+   delay of game: Florida +0.40 (rank 1 of 16, 117 games), other 15 +0.13, p vs own average <0.0001, p vs other 15 0.0021
 
 2. Play-by-play counts as they are, no scaling to the box
-   four types: Florida +0.80 (rank 1 of 16, 117 games), other 15 +0.33, p vs own average <0.0001, p vs other 15 0.0037
-   delay of game: Florida +0.39 (rank 1 of 16, 117 games), other 15 +0.12, p vs own average <0.0001, p vs other 15 0.0008
+   four types: Florida +0.81 (rank 1 of 16, 117 games), other 15 +0.33, p vs own average <0.0001, p vs other 15 0.0031
+   delay of game: Florida +0.40 (rank 1 of 16, 117 games), other 15 +0.12, p vs own average <0.0001, p vs other 15 0.0008
 
 3. Own average from the visitor's other road games only
-   four types: Florida +0.48 (rank 1 of 16, 117 games), other 15 +0.11, p vs own average 0.0064, p vs other 15 0.0411
-   delay of game: Florida +0.28 (rank 1 of 16, 117 games), other 15 +0.05, p vs own average 0.0030, p vs other 15 0.0148
+   four types: Florida +0.49 (rank 1 of 16, 117 games), other 15 +0.11, p vs own average 0.0056, p vs other 15 0.0359
+   delay of game: Florida +0.28 (rank 1 of 16, 117 games), other 15 +0.05, p vs own average 0.0028, p vs other 15 0.0133
 
 4. By play-by-play source
-   2006-2014 (CFBD text), four types: Florida +0.89 (rank 2 of 16, 53 games), other 15 +0.24, p vs own average 0.0008, p vs other 15 0.0144
-   2006-2014 (CFBD text), delay of game: Florida +0.43 (rank 1 of 16, 53 games), other 15 +0.12, p vs own average 0.0002, p vs other 15 0.0062
-   2015-2026 (ESPN text), four types: Florida +0.74 (rank 5 of 16, 64 games), other 15 +0.43, p vs own average 0.0006, p vs other 15 0.1466
-   2015-2026 (ESPN text), delay of game: Florida +0.37 (rank 1 of 16, 64 games), other 15 +0.14, p vs own average 0.0052, p vs other 15 0.0775
+   2006-2014 (CFBD text), four types: Florida +0.91 (rank 2 of 16, 53 games), other 15 +0.24, p vs own average 0.0007, p vs other 15 0.0130
+   2006-2014 (CFBD text), delay of game: Florida +0.44 (rank 1 of 16, 53 games), other 15 +0.12, p vs own average 0.0002, p vs other 15 0.0058
+   2015-2026 (ESPN text), four types: Florida +0.75 (rank 5 of 16, 64 games), other 15 +0.42, p vs own average 0.0006, p vs other 15 0.1362
+   2015-2026 (ESPN text), delay of game: Florida +0.37 (rank 1 of 16, 64 games), other 15 +0.14, p vs own average 0.0052, p vs other 15 0.0754
 
 5. Rank test, leave-one-out and outliers (Florida games)
-   four types: Mann-Whitney p 0.0036; leave one visitor out +0.76 to +0.89; leave one season out +0.76 to +0.90; without the 5 largest games +0.65
-   delay of game: Mann-Whitney p 0.0009; leave one visitor out +0.35 to +0.42; leave one season out +0.37 to +0.44; without the 5 largest games +0.27
+   four types: Mann-Whitney p 0.0029; leave one visitor out +0.77 to +0.90; leave one season out +0.77 to +0.91; without the 5 largest games +0.65
+   delay of game: Mann-Whitney p 0.0008; leave one visitor out +0.36 to +0.42; leave one season out +0.37 to +0.44; without the 5 largest games +0.28
 
 6. Florida minus the other 15, 95% bootstrap interval resampling whole seasons / whole visiting teams
-   four types: seasons +0.14 to +0.76; visiting teams +0.20 to +0.78
+   four types: seasons +0.15 to +0.76; visiting teams +0.21 to +0.79
    delay of game: seasons +0.13 to +0.41; visiting teams +0.11 to +0.44
 
 7. Home teams in their own stadium (play-by-play counts)
    delay of game per home game: Florida 0.46 (rank 1 of 16); Florida away from home 0.46
    home team above its own average: Florida +0.00, all 16 home teams -0.08
-   delay of game, visitor minus home team in the same game: Florida +0.21 (rank 6 of 16), p vs other 15 0.81
+   delay of game, visitor minus home team in the same game: Florida +0.21 (rank 6 of 16), p vs other 15 0.82
 
 8. Play-by-play coverage of the box (visiting team-games)
    text within one penalty of the box: Florida 97%, range over the 16 stadiums 91% to 98%
+
+9. All penalties (box score total), above the visitor's own average
+   all penalties: Florida +0.30 (rank 5 of 16, 117 games), other 15 +0.16, p vs own average 0.2600, p vs other 15 0.6168
