@@ -1,0 +1,111 @@
+Visiting-team pre-snap penalties at SEC stadiums, 2006-2026
+Visiting team-games: 1,961 (113 to 131 per stadium), 884 at 6 p.m. or later
+All FBS road games, four types above own average: +0.181 (13,944 team-games)
+
+Table 1. Four types per game above the visitor's own season average
+          stadium  games  four_at_stadium  four_own_average  four_above  four_se
+          Florida    117             2.86              2.05        0.81     0.16
+        Tennessee    129             2.61              2.02        0.59     0.17
+          Georgia    113             2.63              2.05        0.58     0.17
+         Missouri    118             2.61              2.04        0.57     0.16
+            Texas    129             2.51              1.99        0.52     0.16
+         Oklahoma    121             2.42              1.93        0.49     0.16
+           Auburn    131             2.47              2.07        0.40     0.17
+       Vanderbilt    118             2.34              2.00        0.34     0.14
+          Alabama    123             2.32              2.00        0.32     0.15
+        Texas A&M    124             2.31              2.00        0.31     0.17
+         Ole Miss    122             2.30              2.01        0.29     0.15
+         Arkansas    120             2.29              2.01        0.28     0.16
+         Kentucky    127             2.29              2.06        0.23     0.16
+              LSU    128             2.29              2.07        0.23     0.15
+Mississippi State    122             2.13              2.04        0.09     0.14
+   South Carolina    119             2.04              2.06       -0.02     0.14
+
+Table 2. Florida: t tests (permutation p values are in the csv)
+            measure           games  n_florida  florida  other_15  p_vs_own_average  p_vs_other_15
+     All four types       all games        117   0.8104    0.3477            0.0000         0.0057
+     All four types 6 p.m. or later         46   0.9887    0.3897            0.0002         0.0201
+     All four types   before 6 p.m.         71   0.6948    0.3128            0.0016         0.0836
+        False start       all games        117   0.2343    0.1369            0.0724         0.4668
+        False start 6 p.m. or later         46   0.2581    0.1951            0.2142         0.7666
+        False start   before 6 p.m.         71   0.2189    0.0885            0.1960         0.4539
+      Delay of game       all games        117   0.3980    0.1289            0.0000         0.0023
+      Delay of game 6 p.m. or later         46   0.5751    0.1156            0.0016         0.0109
+      Delay of game   before 6 p.m.         71   0.2833    0.1400            0.0011         0.0998
+Formation or motion       all games        117   0.1210    0.0559            0.0229         0.2317
+Formation or motion 6 p.m. or later         46   0.1251    0.0864            0.1947         0.6931
+Formation or motion   before 6 p.m.         71   0.1184    0.0305            0.0577         0.1711
+       Substitution       all games        117   0.0570    0.0260            0.1890         0.4858
+       Substitution 6 p.m. or later         46   0.0305   -0.0073            0.5977         0.5242
+       Substitution   before 6 p.m.         71   0.0742    0.0537            0.2268         0.7451
+
+Table 3. Florida against each other stadium, four types
+          stadium  games  above  florida_minus  p_welch  p_perm
+        Tennessee    129  0.589          0.221    0.340   0.333
+          Georgia    113  0.576          0.234    0.322   0.322
+         Missouri    118  0.569          0.241    0.288   0.290
+            Texas    129  0.519          0.291    0.200   0.198
+         Oklahoma    121  0.487          0.323    0.158   0.166
+           Auburn    131  0.404          0.406    0.080   0.079
+       Vanderbilt    118  0.342          0.469    0.029   0.034
+          Alabama    123  0.319          0.491    0.025   0.024
+        Texas A&M    124  0.309          0.502    0.033   0.030
+         Ole Miss    122  0.291          0.519    0.017   0.017
+         Arkansas    120  0.280          0.531    0.020   0.018
+         Kentucky    127  0.229          0.582    0.010   0.011
+              LSU    128  0.226          0.584    0.007   0.008
+Mississippi State    122  0.091          0.720    0.001   0.001
+   South Carolina    119 -0.016          0.826    0.000   0.000
+
+Leader test (stadium labels shuffled within season)
+  All four types: leader Florida +0.810, chance of a leader that high p = 0.0424
+  Delay of game: leader Florida +0.398, chance of a leader that high p = 0.0024
+  False start: leader Georgia +0.364, chance of a leader that high p = 0.5167
+
+Table 4. Florida for every combination of the four types (rank of 16 stadiums)
+                                                           types           games  n_florida  florida  florida_rank    leader  other_15  p_vs_own_average  p_vs_other_15
+                                                     False start       all games        117   0.2343             5   Georgia    0.1369            0.0724         0.4668
+                                                     False start 6 p.m. or later         46   0.2581             6  Missouri    0.1951            0.2142         0.7666
+                                                     False start   before 6 p.m.         71   0.2189             3 Tennessee    0.0885            0.1960         0.4539
+                                                   Delay of game       all games        117   0.3980             1   Florida    0.1289            0.0000         0.0023
+                                                   Delay of game 6 p.m. or later         46   0.5751             1   Florida    0.1156            0.0016         0.0109
+                                                   Delay of game   before 6 p.m.         71   0.2833             4 Tennessee    0.1400            0.0011         0.0998
+                                             Formation or motion       all games        117   0.1210             4   Georgia    0.0559            0.0229         0.2317
+                                             Formation or motion 6 p.m. or later         46   0.1251             6  Kentucky    0.0864            0.1947         0.6931
+                                             Formation or motion   before 6 p.m.         71   0.1184             3   Georgia    0.0305            0.0577         0.1711
+                                                    Substitution       all games        117   0.0570             5  Oklahoma    0.0260            0.1890         0.4858
+                                                    Substitution 6 p.m. or later         46   0.0305             7 Tennessee   -0.0073            0.5977         0.5242
+                                                    Substitution   before 6 p.m.         71   0.0742             4       LSU    0.0537            0.2268         0.7451
+                                     False start + Delay of game       all games        117   0.6323             1   Florida    0.2659            0.0000         0.0188
+                                     False start + Delay of game 6 p.m. or later         46   0.8332             2  Missouri    0.3107            0.0006         0.0301
+                                     False start + Delay of game   before 6 p.m.         71   0.5022             2 Tennessee    0.2285            0.0132         0.1820
+                               False start + Formation or motion       all games        117   0.3553             2   Georgia    0.1928            0.0133         0.2676
+                               False start + Formation or motion 6 p.m. or later         46   0.3831             7  Arkansas    0.2815            0.1076         0.6737
+                               False start + Formation or motion   before 6 p.m.         71   0.3373             3   Georgia    0.1190            0.0631         0.2406
+                                      False start + Substitution       all games        117   0.2913             6 Tennessee    0.1629            0.0336         0.3603
+                                      False start + Substitution 6 p.m. or later         46   0.2885             6  Missouri    0.1877            0.1857         0.6505
+                                      False start + Substitution   before 6 p.m.         71   0.2931             3 Tennessee    0.1422            0.0999         0.4089
+                             Delay of game + Formation or motion       all games        117   0.5191             1   Florida    0.1849            0.0000         0.0010
+                             Delay of game + Formation or motion 6 p.m. or later         46   0.7002             1   Florida    0.2020            0.0007         0.0134
+                             Delay of game + Formation or motion   before 6 p.m.         71   0.4017             1   Florida    0.1706            0.0001         0.0275
+                                    Delay of game + Substitution       all games        117   0.4550             1   Florida    0.1549            0.0000         0.0013
+                                    Delay of game + Substitution 6 p.m. or later         46   0.6056             1   Florida    0.1083            0.0004         0.0034
+                                    Delay of game + Substitution   before 6 p.m.         71   0.3575             2 Tennessee    0.1937            0.0011         0.1326
+                              Formation or motion + Substitution       all games        117   0.1780             3   Georgia    0.0819            0.0087         0.1649
+                              Formation or motion + Substitution 6 p.m. or later         46   0.1556             5    Auburn    0.0791            0.1603         0.4973
+                              Formation or motion + Substitution   before 6 p.m.         71   0.1926             2   Georgia    0.0842            0.0264         0.2212
+               False start + Delay of game + Formation or motion       all games        117   0.7534             1   Florida    0.3218            0.0000         0.0092
+               False start + Delay of game + Formation or motion 6 p.m. or later         46   0.9583             1   Florida    0.3971            0.0004         0.0335
+               False start + Delay of game + Formation or motion   before 6 p.m.         71   0.6206             2 Tennessee    0.2591            0.0034         0.0905
+                      False start + Delay of game + Substitution       all games        117   0.6893             1   Florida    0.2918            0.0000         0.0121
+                      False start + Delay of game + Substitution 6 p.m. or later         46   0.8637             2  Missouri    0.3033            0.0003         0.0171
+                      False start + Delay of game + Substitution   before 6 p.m.         71   0.5764             2 Tennessee    0.2822            0.0064         0.1675
+                False start + Formation or motion + Substitution       all games        117   0.4123             2   Georgia    0.2188            0.0058         0.2031
+                False start + Formation or motion + Substitution 6 p.m. or later         46   0.4136             7  Missouri    0.2741            0.0932         0.5764
+                False start + Formation or motion + Substitution   before 6 p.m.         71   0.4115             3   Georgia    0.1727            0.0298         0.2170
+              Delay of game + Formation or motion + Substitution       all games        117   0.5761             1   Florida    0.2108            0.0000         0.0005
+              Delay of game + Formation or motion + Substitution 6 p.m. or later         46   0.7307             1   Florida    0.1947            0.0002         0.0049
+              Delay of game + Formation or motion + Substitution   before 6 p.m.         71   0.4759             1   Florida    0.2243            0.0001         0.0402
+False start + Delay of game + Formation or motion + Substitution       all games        117   0.8104             1   Florida    0.3477            0.0000         0.0057
+False start + Delay of game + Formation or motion + Substitution 6 p.m. or later         46   0.9887             1   Florida    0.3897            0.0002         0.0201
+False start + Delay of game + Formation or motion + Substitution   before 6 p.m.         71   0.6948             2 Tennessee    0.3128            0.0016         0.0836
